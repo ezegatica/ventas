@@ -1,6 +1,6 @@
 // Next.js API route support: https://nextjs.org/docs/api-routes/introduction
 import type { NextApiRequest, NextApiResponse } from "next";
-import { Item, searchItem } from "../../lib/redis";
+import { Item, searchItem } from "../../lib/database";
 
 type Data = {
   items: Item[];
