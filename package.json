@@ -2,6 +2,9 @@
   "name": "@ezegatica/ventas",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -21,7 +24,7 @@
     "autoprefixer": "10.4.14",
     "clsx": "^1.2.1",
     "eslint": "^8.57.1",
-    "next": "15.2.4",
+    "next": "^15.5.29",
     "postcss": "^8.5.3",
     "react": "19.0.0",
     "react-dom": "19.0.0",
@@ -32,7 +35,7 @@
     "@types/node": "18.16.3",
     "@types/react": "19.0.12",
     "@types/react-dom": "19.0.4",
-    "eslint-config-next": "15.2.4",
+    "eslint-config-next": "^15.5.29",
     "eslint-plugin-import": "^2.27.5",
     "prettier": "3.0.1",
     "typescript": "5.0.4",
