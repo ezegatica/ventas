@@ -11,9 +11,12 @@ export default function BuyButton({
   item: Item;
 }) {
   function consultarItem() {
-    window.open(
-      `https://api.whatsapp.com/send?phone=${phone}&text=Hola! Estoy interesado en el producto de tu venta de garage '${item?.nombre}'`
+    const username = phone.trim().replace(/^@/, '');
+    const text = encodeURIComponent(
+      `Hola! Estoy interesado en el producto de tu venta de garage '${item?.nombre ?? ''}'`
     );
+
+    window.open(`https://wa.me/${encodeURIComponent(username)}?text=${text}`);
   }
   return (
     <button
