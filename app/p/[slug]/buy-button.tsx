@@ -12,11 +12,18 @@ export default function BuyButton({
 }) {
   function consultarItem() {
     const username = phone.trim().replace(/^@/, '');
+    if (!username || !/^[A-Za-z0-9._+-]{1,64}$/.test(username)) {
+      return;
+    }
     const text = encodeURIComponent(
       `Hola! Estoy interesado en el producto de tu venta de garage '${item?.nombre ?? ''}'`
     );
 
-    window.open(`https://wa.me/${encodeURIComponent(username)}?text=${text}`);
+    window.open(
+      `https://wa.me/${encodeURIComponent(username)}?text=${text}`,
+      '_blank',
+      'noopener,noreferrer'
+    );
   }
   return (
     <button
